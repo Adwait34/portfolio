@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Adwait — Developer portfolio. Full-stack, AI, and blockchain projects." />
+  <meta name="theme-color" content="#0a0c0f" />
+  <title>Adwait · Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='monospace' fill='%233dff9a'>&gt;_</text></svg>" />
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__brand">
+        <span class="prompt">&gt;_</span>adwait<span class="cursor">_</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#about" class="nav__link"><span class="nav__num">01.</span> about</a>
+        <a href="#skills" class="nav__link"><span class="nav__num">02.</span> skills</a>
+        <a href="#projects" class="nav__link"><span class="nav__num">03.</span> projects</a>
+        <a href="#contact" class="nav__link"><span class="nav__num">04.</span> contact</a>
+        <a href="https://github.com/Adwait34" target="_blank" rel="noopener" class="btn btn--sm">GitHub ↗</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav__mobile" id="navMobile" aria-label="Mobile">
+      <a href="#about" class="nav__link"><span class="nav__num">01.</span> about</a>
+      <a href="#skills" class="nav__link"><span class="nav__num">02.</span> skills</a>
+      <a href="#projects" class="nav__link"><span class="nav__num">03.</span> projects</a>
+      <a href="#contact" class="nav__link"><span class="nav__num">04.</span> contact</a>
+      <a href="https://github.com/Adwait34" target="_blank" rel="noopener" class="btn btn--sm">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container">
+        <div class="terminal terminal--interactive" id="terminal">
+          <div class="terminal__bar">
+            <span class="dot dot--red"></span>
+            <span class="dot dot--yellow"></span>
+            <span class="dot dot--green"></span>
+            <span class="terminal__title">adwait@dev: ~/portfolio — zsh</span>
+          </div>
+          <div class="terminal__body" id="termBody">
+            <div class="term-history" id="termHistory">
+              <p class="term-line"><span class="term-prompt">$</span> whoami</p>
+              <p class="term-out" id="typeTarget"></p>
+            </div>
+            <div class="term-input-line" id="termInputLine" hidden>
+              <span class="term-prompt">$</span>
+              <input
+                class="term-input"
+                id="termInput"
+                type="text"
+                autocomplete="off"
+                autocapitalize="off"
+                autocorrect="off"
+                spellcheck="false"
+                aria-label="Interactive terminal — type a command"
+              />
+            </div>
+          </div>
+        </div>
+
+        <p class="hero__eyebrow">// hi, my name is</p>
+        <h1 class="hero__title">Adwait.</h1>
+        <h2 class="hero__subtitle">I build things for the web &amp; beyond.</h2>
+        <p class="hero__lead">
+          A developer who enjoys turning ideas into working software — from
+          <span class="accent">AI-powered web apps</span> to
+          <span class="accent">blockchain proofs-of-concept</span>, games, and
+          desktop tools. I care about clean code and building things that solve real problems.
+        </p>
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">View my work</a>
+          <a href="Adwait_Gondhalekar.pdf" class="btn" target="_blank" rel="noopener">Résumé ↗</a>
+          <a href="#contact" class="btn">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">01.</span> about<span class="section__line"></span></h2>
+        <div class="about">
+          <div class="about__text">
+            <p>
+              Hello! I'm Adwait, a developer who likes building across the stack.
+              My work spans a handful of domains — I've built an
+              <span class="accent">AI web application for mental wellness</span>,
+              a <span class="accent">blockchain-based academic credential verifier</span>,
+              a 2D Unity game, and a few desktop utilities along the way.
+            </p>
+            <p>
+              I'm most at home wiring up backends in Python, shipping React
+              frontends, and experimenting with newer tech — smart contracts,
+              AI, and game engines. I treat every project as a chance to learn
+              something new and ship something useful.
+            </p>
+            <p>Technologies I've been working with recently:</p>
+            <ul class="about__list">
+              <li>Python</li>
+              <li>JavaScript / React</li>
+              <li>Solidity &amp; Ethereum</li>
+              <li>Java</li>
+              <li>Unity / C#</li>
+              <li>Git &amp; GitHub</li>
+            </ul>
+          </div>
+          <aside class="about__card">
+            <div class="stat">
+              <span class="stat__num" data-count="8">0</span>
+              <span class="stat__label">public repos</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="5">0</span>
+              <span class="stat__label">domains explored</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="6">0</span>
+              <span class="stat__label">languages used</span>
+            </div>
+            <pre class="about__snippet"><code><span class="c-key">const</span> <span class="c-var">adwait</span> = {
+  <span class="c-prop">role</span>: <span class="c-str">'developer'</span>,
+  <span class="c-prop">focus</span>: [<span class="c-str">'web'</span>, <span class="c-str">'ai'</span>, <span class="c-str">'web3'</span>],
+  <span class="c-prop">learning</span>: <span class="c-key">true</span>,
+};</code></pre>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">02.</span> skills<span class="section__line"></span></h2>
+        <div class="skills">
+          <article class="skill-card">
+            <h3 class="skill-card__title">// languages</h3>
+            <ul class="tag-list">
+              <li>Python</li><li>JavaScript</li><li>Java</li><li>Solidity</li><li>C#</li><li>Shell</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3 class="skill-card__title">// frameworks &amp; libs</h3>
+            <ul class="tag-list">
+              <li>React</li><li>Node.js</li><li>Web3.js</li><li>Unity</li><li>Flask</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3 class="skill-card__title">// tools &amp; platforms</h3>
+            <ul class="tag-list">
+              <li>Git</li><li>GitHub</li><li>Ganache</li><li>Metamask</li><li>Truffle</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3 class="skill-card__title">// interests</h3>
+            <ul class="tag-list">
+              <li>AI / ML</li><li>Blockchain</li><li>Game Dev</li><li>Full-stack</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">03.</span> projects<span class="section__line"></span></h2>
+        <div class="projects" id="projectsGrid">
+
+          <article class="project">
+            <div class="project__top">
+              <span class="project__icon">◆</span>
+              <div class="project__links">
+                <a href="https://github.com/Adwait34/Academic_Credential_Verifier_POC" target="_blank" rel="noopener" aria-label="GitHub repository">↗</a>
+              </div>
+            </div>
+            <h3 class="project__title">Academic Credential Verifier</h3>
+            <p class="project__desc">
+              A blockchain-based system for secure student records and tamper-proof
+              credential verification. Universities issue digital certificates via
+              Solidity smart contracts on a private Ethereum network; employers verify
+              instantly with QR codes and Metamask.
+            </p>
+            <ul class="project__stack">
+              <li>Solidity</li><li>React</li><li>Ethereum</li><li>Ganache</li>
+            </ul>
+          </article>
+
+          <article class="project">
+            <div class="project__top">
+              <span class="project__icon">◆</span>
+              <div class="project__links">
+                <a href="https://github.com/Adwait34/MentalWellness" target="_blank" rel="noopener" aria-label="GitHub repository">↗</a>
+              </div>
+            </div>
+            <h3 class="project__title">MentalWellness</h3>
+            <p class="project__desc">
+              An AI web application focused on mental wellness and physical health
+              monitoring — combining conversational support with health tracking to
+              help users stay on top of their wellbeing.
+            </p>
+            <ul class="project__stack">
+              <li>Python</li><li>AI / ML</li><li>Web</li>
+            </ul>
+          </article>
+
+          <article class="project">
+            <div class="project__top">
+              <span class="project__icon">◆</span>
+              <div class="project__links">
+                <a href="https://github.com/Adwait34/AssetPulse" target="_blank" rel="noopener" aria-label="GitHub repository">↗</a>
+              </div>
+            </div>
+            <h3 class="project__title">AssetPulse</h3>
+            <p class="project__desc">
+              A Python application for tracking and managing financial assets,
+              including a fixed-deposit manager module — helping keep tabs on
+              investments and maturity in one place.
+            </p>
+            <ul class="project__stack">
+              <li>Python</li><li>Finance</li>
+            </ul>
+          </article>
+
+          <article class="project">
+            <div class="project__top">
+              <span class="project__icon">◆</span>
+              <div class="project__links">
+                <a href="https://github.com/Adwait34/EnemyAtTheGates" target="_blank" rel="noopener" aria-label="GitHub repository">↗</a>
+              </div>
+            </div>
+            <h3 class="project__title">Enemy At The Gates</h3>
+            <p class="project__desc">
+              A 2D game built in Unity — a hands-on dive into game development,
+              from mechanics and level design to scripting gameplay logic in C#.
+            </p>
+            <ul class="project__stack">
+              <li>Unity</li><li>C#</li><li>Game Dev</li>
+            </ul>
+          </article>
+
+          <article class="project">
+            <div class="project__top">
+              <span class="project__icon">◆</span>
+              <div class="project__links">
+                <a href="https://github.com/Adwait34/Electricity-Bill-Mang." target="_blank" rel="noopener" aria-label="GitHub repository">↗</a>
+              </div>
+            </div>
+            <h3 class="project__title">Electricity Bill Management</h3>
+            <p class="project__desc">
+              A Java desktop application for managing electricity billing —
+              handling customer records, consumption, and bill generation through
+              a clean desktop interface.
+            </p>
+            <ul class="project__stack">
+              <li>Java</li><li>Desktop</li>
+            </ul>
+          </article>
+
+          <article class="project project--more">
+            <div class="project__top">
+              <span class="project__icon">▸</span>
+            </div>
+            <h3 class="project__title">More on GitHub</h3>
+            <p class="project__desc">
+              Coursework, experiments, and everything else lives on my GitHub.
+              Take a look around.
+            </p>
+            <a href="https://github.com/Adwait34?tab=repositories" target="_blank" rel="noopener" class="btn btn--sm">Browse all repos ↗</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section section--contact" id="contact">
+      <div class="container container--narrow">
+        <p class="contact__eyebrow">// 04. what's next?</p>
+        <h2 class="contact__title">Get in touch</h2>
+        <p class="contact__lead">
+          I'm always open to interesting projects, collaborations, or just a
+          good conversation about tech. My inbox is open — I'll do my best to
+          get back to you.
+        </p>
+        <a href="mailto:adwait.aag@gmail.com" class="btn btn--primary btn--lg">Say hello</a>
+        <div class="contact__socials">
+          <a href="https://github.com/Adwait34" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:adwait.aag@gmail.com">Email</a>
+          <a href="Adwait_Gondhalekar.pdf" target="_blank" rel="noopener">Résumé</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <!-- ===== JURASSIC EASTER EGG: Raptor Paddock 09 ===== -->
+      <section class="paddock" id="paddock" aria-label="Raptor containment paddock">
+        <div class="paddock__top">
+          <span class="paddock__id">// paddock_09 · <span class="paddock__species">velociraptor</span></span>
+          <span class="paddock__status" id="paddockStatus" role="status" aria-live="polite">
+            <span class="led"></span>
+            <span class="paddock__state">SECURE</span>
+            <span class="paddock__sep">·</span>
+            fence: <span class="paddock__fence-word">ONLINE</span>
+            <span class="volt-chip">⚡ 10,000 V</span>
+          </span>
+        </div>
+        <div class="yard" id="yard">
+          <!-- floodlight pools -->
+          <div class="pool pool--tower" aria-hidden="true"></div>
+          <div class="pool pool--flood" aria-hidden="true"></div>
+
+          <!-- jungle canopy pressing in around the perimeter -->
+          <svg class="flora flora--tl" viewBox="0 0 140 70" aria-hidden="true">
+            <circle cx="16" cy="18" r="17" /><circle cx="44" cy="10" r="13" /><circle cx="68" cy="20" r="11" />
+            <circle cx="30" cy="38" r="14" /><circle cx="6" cy="46" r="12" /><circle cx="54" cy="42" r="9" />
+            <circle cx="90" cy="8" r="9" />
+          </svg>
+          <svg class="flora flora--tr" viewBox="0 0 110 60" aria-hidden="true">
+            <circle cx="92" cy="12" r="15" /><circle cx="66" cy="8" r="11" /><circle cx="102" cy="36" r="11" />
+            <circle cx="80" cy="28" r="9" />
+          </svg>
+          <svg class="flora flora--bl" viewBox="0 0 170 70" aria-hidden="true">
+            <circle cx="16" cy="52" r="17" /><circle cx="44" cy="58" r="14" /><circle cx="70" cy="50" r="11" />
+            <circle cx="30" cy="32" r="12" /><circle cx="8" cy="24" r="10" /><circle cx="94" cy="60" r="10" />
+            <circle cx="58" cy="34" r="8" />
+          </svg>
+          <svg class="flora flora--br" viewBox="0 0 150 70" aria-hidden="true">
+            <circle cx="132" cy="54" r="16" /><circle cx="104" cy="60" r="13" /><circle cx="142" cy="28" r="12" />
+            <circle cx="112" cy="40" r="10" /><circle cx="84" cy="58" r="9" />
+          </svg>
+
+          <!-- observation tower + floodlight units -->
+          <div class="decor decor--tower" aria-hidden="true">
+            <svg viewBox="0 0 40 40">
+              <rect x="7" y="7" width="26" height="26" rx="3" />
+              <line x1="7" y1="7" x2="33" y2="33" /><line x1="33" y1="7" x2="7" y2="33" />
+              <rect class="cab" x="14" y="14" width="12" height="12" rx="2" />
+            </svg>
+            <span class="decor__label">OBS-1</span>
+          </div>
+          <div class="decor decor--flood" aria-hidden="true">
+            <svg viewBox="0 0 20 20">
+              <circle cx="10" cy="10" r="6" />
+              <circle class="bulb" cx="10" cy="10" r="2.4" />
+            </svg>
+            <span class="decor__label">FLD-2</span>
+          </div>
+          <div class="decor decor--deck" aria-hidden="true">
+            <svg viewBox="0 0 24 64">
+              <rect x="4" y="2" width="16" height="60" rx="3" />
+              <line x1="4" y1="18" x2="20" y2="18" />
+              <line x1="4" y1="33" x2="20" y2="33" />
+              <line x1="4" y1="48" x2="20" y2="48" />
+            </svg>
+            <span class="decor__label">GALLERY</span>
+          </div>
+          <div class="decor decor--pad" aria-hidden="true">
+            <svg viewBox="0 0 44 44">
+              <circle cx="22" cy="22" r="20" />
+              <circle class="pad-ring" cx="22" cy="22" r="14" />
+              <text x="22" y="27.5">H</text>
+            </svg>
+            <span class="decor__label">HELIPAD</span>
+          </div>
+
+          <svg class="hex-svg" id="hexSvg" viewBox="0 0 340 180" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <!-- interior tint + terrain -->
+            <polygon class="hex-fill" points="52,6 288,6 334,52 334,128 288,174 52,174 6,128 6,52" />
+            <g class="pen-terrain">
+              <ellipse class="dirt" cx="170" cy="92" rx="36" ry="17" />
+              <circle cx="105" cy="52" r="11" /><circle cx="122" cy="44" r="8" /><circle cx="90" cy="44" r="7" />
+              <circle cx="238" cy="126" r="12" /><circle cx="222" cy="136" r="8" /><circle cx="252" cy="134" r="7" />
+              <rect class="feed" x="60" y="106" width="12" height="9" rx="1" />
+            </g>
+            <!-- steel fence: dark rail + cross-ties + live wire (top gate edge excluded) -->
+            <polyline class="hex-fence" points="288,6 334,52 334,128 288,174 52,174 6,128 6,52 52,6" />
+            <polyline class="hex-ties" points="288,6 334,52 334,128 288,174 52,174 6,128 6,52 52,6" />
+            <polyline class="hex-current" points="288,6 334,52 334,128 288,174 52,174 6,128 6,52 52,6" />
+            <!-- sliding gate: retracts into the left post on breach -->
+            <line class="hex-gate" id="hexGate" x1="54" y1="6" x2="286" y2="6" />
+            <!-- fence posts (gate ends carry amber beacons) + mid-span insulators -->
+            <g class="hex-posts">
+              <circle class="beacon" cx="52" cy="6" r="4" /><circle class="beacon" cx="288" cy="6" r="4" />
+              <circle cx="334" cy="52" r="3.5" /><circle cx="334" cy="128" r="3.5" />
+              <circle cx="288" cy="174" r="3.5" /><circle cx="52" cy="174" r="3.5" />
+              <circle cx="6" cy="128" r="3.5" /><circle cx="6" cy="52" r="3.5" />
+            </g>
+            <g class="hex-insulators">
+              <circle cx="334" cy="90" r="2.2" /><circle cx="6" cy="90" r="2.2" />
+              <circle cx="170" cy="174" r="2.2" /><circle cx="311" cy="151" r="2.2" />
+              <circle cx="29" cy="151" r="2.2" />
+            </g>
+            <!-- DANGER 10,000 VOLTS signage -->
+            <g class="volt-sign" transform="translate(120 174)">
+              <rect x="-15" y="-8" width="30" height="16" rx="1.6" />
+              <path class="bolt" d="M-9.5,-4.5 L-12,0.8 L-10.2,0.8 L-11.6,5 L-7.2,-0.6 L-9,-0.6 Z" />
+              <text class="sign-t1" x="3" y="-1.6">DANGER</text>
+              <text class="sign-t2" x="3" y="5.6">10,000V</text>
+            </g>
+            <g class="volt-sign" transform="translate(29 29) rotate(-45)">
+              <rect x="-15" y="-8" width="30" height="16" rx="1.6" />
+              <path class="bolt" d="M-9.5,-4.5 L-12,0.8 L-10.2,0.8 L-11.6,5 L-7.2,-0.6 L-9,-0.6 Z" />
+              <text class="sign-t1" x="3" y="-1.6">DANGER</text>
+              <text class="sign-t2" x="3" y="5.6">10,000V</text>
+            </g>
+            <g class="volt-sign" transform="translate(311 29) rotate(45)">
+              <rect x="-15" y="-8" width="30" height="16" rx="1.6" />
+              <path class="bolt" d="M-9.5,-4.5 L-12,0.8 L-10.2,0.8 L-11.6,5 L-7.2,-0.6 L-9,-0.6 Z" />
+              <text class="sign-t1" x="3" y="-1.6">DANGER</text>
+              <text class="sign-t2" x="3" y="5.6">10,000V</text>
+            </g>
+          </svg>
+          <div class="yard__field" id="penField" aria-hidden="true"></div>
+          <div class="heli-shadow" id="heliShadow" aria-hidden="true"></div>
+          <div class="heli" id="heli" aria-hidden="true">
+            <svg viewBox="0 0 44 44">
+              <line class="heli-boom" x1="22" y1="24" x2="22" y2="38" />
+              <line class="heli-tailrotor" x1="18" y1="38" x2="26" y2="38" />
+              <ellipse class="heli-body" cx="22" cy="18" rx="6" ry="9" />
+              <g class="heli-rotor">
+                <line x1="4" y1="18" x2="40" y2="18" />
+                <line x1="22" y1="0" x2="22" y2="36" />
+              </g>
+              <circle class="heli-hub" cx="22" cy="18" r="2" />
+            </svg>
+          </div>
+          <div class="breach-flag" id="penBreach" aria-hidden="true">⚠ PADDOCK BREACH ⚠</div>
+        </div>
+        <div class="paddock__foot">
+          <span class="paddock__hint" id="paddockHint">// 4 assets contained · perimeter fence live</span>
+          <button class="paddock__resecure" id="reSecure" type="button" hidden>⟳ re-secure paddock</button>
+        </div>
+      </section>
+
+      <p class="footer__text">
+        <span class="prompt">&gt;_</span> designed &amp; built by Adwait ·
+        <span class="footer__muted">crafted with clean code</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
